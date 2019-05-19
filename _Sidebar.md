@@ -2,26 +2,26 @@
 
 ### 共通
 
-- [リストクラス](wiki/List)
-- [ファイルIO](wiki/FileIo)
+- [リストクラス](List)
+- [ファイルIO](FileIo)
 
 ### マップ関連
 
-- [マップファイル（.mps）](wiki/Mps)
+- [マップファイル（.mps）](Mps)
 
 ### コモンイベント関連
 
-- [コモンイベント（CommonEvent.dat）](wiki/CommonEvent)
+- [コモンイベント（CommonEvent.dat）](CommonEvent)
 
 ### マップ/コモンイベント共通
 
-- [イベントコマンド（EventCommand）](wiki/EventCommand)
+- [イベントコマンド（EventCommand）](EventCommand)
 
 ### データベース関連
 
-- [データベースデータ](wiki/DatabaseData)
+- [データベースデータ](DatabaseData)
 
 ### システム設定
 
-- [ウディタバージョン指定](wiki/WoditorVersion)
-- [ロガー](wiki/WodiLibLogger)
+- [ウディタバージョン指定](WoditorVersion)
+- [ロガー](WodiLibLogger)
