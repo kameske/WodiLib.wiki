@@ -2,32 +2,26 @@
 
 ### 共通
 
-- [リストクラス](wiki/Example/Cmn/List)
-- [ファイルIO](wiki/Example/Cmn/FileIo)
+- [リストクラス](wiki/List)
+- [ファイルIO](wiki/FileIo)
 
 ### マップ関連
 
-- [マップファイル（.mps）](wiki/Examples/Map/Mps)
+- [マップファイル（.mps）](wiki/Mps)
 
 ### コモンイベント関連
 
-- [コモンイベント（CommonEvent.dat）](wiki/Examples/Common/CommonEvent)
+- [コモンイベント（CommonEvent.dat）](wiki/CommonEvent)
 
 ### マップ/コモンイベント共通
 
-- [イベントコマンド（EventCommand）](wiki/Examples/Event/EventCommand)
+- [イベントコマンド（EventCommand）](wiki/EventCommand)
 
 ### データベース関連
 
-- [データベースデータファイル（Database.dat）](wiki/Example/Database/DatabaseDat)
-- [データベースプロジェクトファイル（Database.project）](wiki/Examples/Database/DatabaseProject)
-- [データベースデータ&プロジェクト（DatabaseMergedData）](wiki/Examples/Database/DatabaseMergedData)
-- [タイプセット（.dbtypeset）](wiki/Examples/Database/DbTypeSet)
-- [タイプ（.dbtype）](wiki/Examples/Database/DbType)
-- [データ（.dbdata）](wiki/Examples/Database/DbData)
+- [データベースデータ](wiki/DatabaseData)
 
 ### システム設定
 
-- [ウディタバージョン指定](wiki/Examles/Sys/WoditorVersion)
-- [ロガー](wiki/Examples/Sys/WodiLibLogger)
-- [リストプロパティイベントハンドラ](wiki/Examples/Sys/ListEventHandler)
+- [ウディタバージョン指定](wiki/WoditorVersion)
+- [ロガー](wiki/WodiLibLogger)
